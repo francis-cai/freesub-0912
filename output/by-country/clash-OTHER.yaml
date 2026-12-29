@@ -5,21 +5,21 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaohe
-  server: 104.17.215.148
+  server: JP032009.ssgreen.org
   port: 443
   udp: true
   type: vmess
-  uuid: e6b39bae-ee37-4565-b8af-8bb35189013b
+  uuid: f12e8414-948e-4ef4-93b6-96ea49883461
   alterId: 0
   cipher: auto
   tls: true
-  servername: raising-brunette-pointing-orbit.trycloudflare.com
+  servername: JP032009.ssgreen.org
   skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /e6b39bae-ee37-4565-b8af-8bb35189013b-vmess
+    path: /wes
     headers:
-      Host: raising-brunette-pointing-orbit.trycloudflare.com
+      Host: JP032009.ssgreen.org
 proxy-groups:
 - name: PROXIES
   type: select

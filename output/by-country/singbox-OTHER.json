@@ -6,20 +6,20 @@
     {
       "type": "vmess",
       "tag": "🌐 其他地区 (Other) 01 - xiaohe",
-      "server": "104.17.215.148",
+      "server": "JP032009.ssgreen.org",
       "server_port": 443,
-      "uuid": "e6b39bae-ee37-4565-b8af-8bb35189013b",
+      "uuid": "f12e8414-948e-4ef4-93b6-96ea49883461",
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "raising-brunette-pointing-orbit.trycloudflare.com",
+        "server_name": "JP032009.ssgreen.org",
         "insecure": false
       },
       "transport": {
         "type": "ws",
-        "path": "/e6b39bae-ee37-4565-b8af-8bb35189013b-vmess",
+        "path": "/wes",
         "headers": {
-          "Host": "raising-brunette-pointing-orbit.trycloudflare.com"
+          "Host": "JP032009.ssgreen.org"
         }
       }
     },
